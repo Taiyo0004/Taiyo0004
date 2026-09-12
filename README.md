@@ -1,6 +1,6 @@
 ### Hey there <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I'm **Aditya**, a data science and machine learning student based in Indore, Madhya Pradesh.
+I'm **Aditya**, a data science and machine learning student based in India.
 
 I build things with Python, SQL, and data — from autonomous vehicle systems to data science projects. I focus on understanding the fundamentals deeply, writing as much as code as possible, and learning how to be a good programmer
 
