@@ -1,27 +1,27 @@
-# 💫 About Me:
-🔭 I’m currently working on Adas System, LLM from scratch projects, Game Development<br>🤝 I’m looking for help with Game Development<br>🌱 I’m currently learning Machine Learning and Game Development in Python and C#<br>⚡ Fun fact I have made an agentic customizable system 
+### Hey there <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
+I'm **Aditya**, a data science and machine learning student based in Indore, Madhya Pradesh.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/mzfjYBjZ) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_____taiyo_____) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/channel/UCk35UDskAzwZ3D7V0ylFHXA) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityanaidu1014@gmail.com) 
+I build things with Python, SQL, and data — from autonomous vehicle systems to data science projects. I focus on understanding the fundamentals deeply, writing as much as code as possible, and learning how to be a good programmer
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=flat-square&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=flat-square&logo=Itch.io&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Taiyo0004&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Taiyo0004&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Taiyo0004&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently learning data science fundamentals (Python, SQL, NumPy, Pandas) and building projects that teach me how to work with data end-to-end.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Taiyo0004&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Most of my recent work is in Python, with some C++ for systems work. I'm passionate about machine learning, computer vision, and making AI accessible.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+Although I have worked a lot in computer vision but I want to understand the concept of machine learning deeply other than computer vision algorithm. 
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Taiyo0004&limit=5&theme=dark&combine_all_yearly_contributions=true)
+#### What I'm Working On
 
----
-[![](https://visitcount.itsvg.in/api?id=Taiyo0004&icon=0&color=0)](https://visitcount.itsvg.in)
+- Building my data science foundation
+- Real-world data projects on GitHub
+- Learning to explain my work clearly
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+#### Tech I Use
+
+Python, C++, SQL, NumPy, Pandas, PyTorch, Flask, FastAPI, ROS2, OpenCV
+
+#### Fun Facts
+
+- I love programming so much so that I could not sleep once for the whole night to complete a project
+- Passionate about data science and machine learning
+- I want to build games as a hobby (currently learning Pygame)
