@@ -1,27 +1,24 @@
 ### Hey there <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I'm **Aditya**, a data science and machine learning student based in India.
+I'm **Aditya Naidu**, a B.Tech CSE (AI/ML) student from Indore, India.
 
-I build things with Python, SQL, and data — from autonomous vehicle systems to data science projects. I focus on understanding the fundamentals deeply, writing as much as code as possible, and learning how to be a good programmer
+I work on **Computer Vision, on-device ML optimization, and autonomous systems** — mostly in Python and PyTorch, with C++ and ROS2 for robotics and edge deployment. I prefer building things from scratch, deploying them on real hardware, and measuring the actual latency and accuracy trade-offs.
 
-Currently learning data science fundamentals (Python, SQL, NumPy, Pandas) and building projects that teach me how to work with data end-to-end.
+#### Selected Work
 
-Most of my recent work is in Python, with some C++ for systems work. I'm passionate about machine learning, computer vision, and making AI accessible.
+- **[Multi-Task Road Perception (A-YOLOM)](https://github.com/Taiyo0004/optimized_multi_head_model)** — Single-pass YOLOv8 architecture for joint road object detection and 3-class lane segmentation (solid/dashed) with row-scan quadratic curve fitting, trained on BDD100K.
+- **[On-Device CLIP Image Retrieval](https://github.com/Taiyo0004/On-Device-CLIP-Retrieval)** — Offline text-to-image search using ONNX Runtime and selective INT8 quantization (59.7% smaller, 1.74x faster on CPU with minimal recall drop).
+- **[Mini CLIP](https://github.com/Taiyo0004/Mini-CLIP)** — CLIP-style dual encoder trained from scratch in PyTorch on Flickr8k.
+- **[Multi-Head Agent](https://github.com/Taiyo0004/Multi-head-Agent)** — Frozen Qwen2.5-0.5B with three role-specific LoRA heads and shared-prefix KV cache forking.
+- **[Team Acroracerz (aBAJA SAE India)](https://adityanaidu.work/demo.html)** — Captain & AI/ADAS Lead. Built ROS2 (Humble) sensor fusion and deployed 50 Hz LKA/AEB stacks on an NVIDIA Jetson Orin NX (AIR 1 in AEB, Drive-by-Wire Award).
 
-Although I have worked a lot in computer vision but I want to understand the concept of machine learning deeply other than computer vision algorithm. 
+#### Tech Stack
 
-#### What I'm Working On
+Python, C++, PyTorch, OpenCV, YOLOv8, ONNX Runtime, ROS2 (Humble), FastAPI, Hugging Face Transformers, PEFT/LoRA, NumPy, SQL, Linux/Ubuntu
 
-- Building my data science foundation
-- Real-world data projects on GitHub
-- Learning to explain my work clearly
+#### Outside of ML
 
-#### Tech I Use
+- I enjoy building games on the side as a hobby.
+- Open to Computer Vision, ML, and Robotics/Edge AI internships.
 
-Python, C++, SQL, NumPy, Pandas, PyTorch, Flask, FastAPI, ROS2, OpenCV
-
-#### Fun Facts
-
-- I love programming so much so that I could not sleep once for the whole night to complete a project
-- Passionate about data science and machine learning
-- I want to build games as a hobby (currently learning Pygame)
+[LinkedIn](https://linkedin.com/in/aditya--naidu) · [Email](mailto:adityanaidu1014@gmail.com)
